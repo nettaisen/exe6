@@ -1,11 +1,11 @@
 # This game's content site (https://nettai.n1gp.net/<game>/), which nettai downloads the game's content from, built
 # from this repository's releases each time one is published (nettai's docs/design/content-deployment.md §4). Each
-# release, tagged <line>-r<revision> (0.11-r1) and made by `nettai-content publish <game>` in the engine's checkout,
+# release, tagged <line>-<version> (0.31-1.0.0) and made by `nettai-content publish <game>` in the engine's checkout,
 # holds one bundle of the game's content for nettai's <line>: <id>.tar.gz, and bundle.json, its index entry. The site
 # serves:
 #
-#   index.json               the game's bundles by line, each line's in revision order
-#                            ({"game": "exe6", "lines": {"0.11": [{"id": ..., "content_hash": ..., "revision": 1, ...}]}})
+#   index.json               the game's bundles by line, each line's in version order
+#                            ({"game": "exe6", "lines": {"0.31": [{"id": ..., "version": "1.0.0", ...}]}})
 #   bundles/<id>.tar.gz      every bundle, named by its id (the SHA-256 of its tar), checked against it
 #
 # The bundles stay out of git: a release's files are kept by GitHub, and this workflow puts them on the site. The site
@@ -64,19 +64,22 @@ jobs:
           (site / "bundles").mkdir(parents=True)
           lines = {}
           for tag in pathlib.Path("tags.txt").read_text().split():
-              m = re.fullmatch(r"(\d+\.\d+)-r([1-9]\d*)", tag)
+              # (Line 0.30 and before numbered their releases by revision, <line>-r<revision>.)
+              m = re.fullmatch(r"(\d+\.\d+)-(?:r([1-9]\d*)|(\d+\.\d+\.\d+))", tag)
               if not m:
-                  print(f"skipping release {tag}: not <line>-r<revision>")
+                  print(f"skipping release {tag}: neither <line>-<version> nor <line>-r<revision>")
                   continue
-              line, revision = m.group(1), int(m.group(2))
+              line, revision, version = m.group(1), m.group(2), m.group(3)
               d = pathlib.Path("download") / tag
               d.mkdir(parents=True)
               def download(name):
                   subprocess.run(["gh", "release", "download", tag, "-R", repo, "-p", name, "-D", str(d)], check=True)
                   return (d / name).read_bytes()
               entry = json.loads(download("bundle.json"))
-              if entry["revision"] != revision:
-                  raise SystemExit(f"{tag}: its bundle.json is revision {entry['revision']}'s")
+              named = version or int(revision)
+              stated = entry["version" if version else "revision"]
+              if stated != named:
+                  raise SystemExit(f"{tag}: its bundle.json is {stated}'s")
               name = f"{entry['id']}.tar.gz"
               data = download(name)
               if len(data) != entry["size"]:
@@ -86,15 +89,20 @@ jobs:
                   raise SystemExit(f"{tag}: {name}'s tar's SHA-256 is {sha}")
               (site / "bundles" / name).write_bytes(data)
               entry["url"] = os.environ["BASE"].rstrip("/") + f"/bundles/{name}"
-              lines.setdefault(line, []).append(entry)
-              print(f"{tag}: {entry['id']}, content hash {entry['content_hash']}, {len(data):,} bytes")
-          # (A line may have gaps where releases were deleted, but no revision twice.)
-          for line, entries in lines.items():
-              entries.sort(key=lambda e: e["revision"])
-              revisions = [e["revision"] for e in entries]
-              if len(set(revisions)) != len(revisions):
-                  raise SystemExit(f"line {line}'s releases repeat a revision: {revisions}")
-          index = {"game": game, "lines": {line: lines[line] for line in sorted(lines)}}
+              order = tuple(map(int, version.split("."))) if version else (int(revision),)
+              lines.setdefault(line, []).append((order, entry))
+              print(f"{tag}: {entry['id']}, {len(data):,} bytes")
+          # (A line may have gaps where releases were deleted, but none twice.)
+          index = {"game": game, "lines": {}}
+          for line in sorted(lines):
+              orders = sorted(order for order, _ in lines[line])
+              if len(set(orders)) != len(orders):
+                  raise SystemExit(f"line {line}'s releases repeat one: {orders}")
+              entries = [entry for _, entry in sorted(lines[line], key=lambda e: e[0])]
+              # The apps of line 0.30 and before read the whole index, and none of it where an entry has no revision.
+              for at, entry in enumerate(entries, 1):
+                  entry.setdefault("revision", at)
+              index["lines"][line] = entries
           (site / "index.json").write_text(json.dumps(index, indent=2) + "\n")
           PY
       - uses: actions/upload-pages-artifact@v5
