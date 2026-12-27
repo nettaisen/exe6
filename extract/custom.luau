@@ -190,6 +190,60 @@ local function rom_pointer(p: number): boolean
     return p >= 0x0800_0000 and p < 0x0A00_0000
 end
 
+-- AquaCross's name in the form list, AQUA: the US release's picture says SPOUT, and everything else here calls the
+-- Cross AquaCross. The letters are the US pictures' own (the A of THAWK, the U of DUST, the O of SPOUT given a tail),
+-- placed as the other names of four letters are. For each look of the name (the cursor's row's, then the others'), the
+-- last five tiles of its two rows of nine; the first four, the portrait and the bar beside it, are the Japanese
+-- picture's, whose shorter name leaves them clear.
+local AQUA_NAME = {
+    [[
+        ccccccccbbbbbbbbbbbbbbbbccccddddccdc9d99ccdc99ddccdc99ddccdc99dd
+        ccccccccbbbbbbbbbbbbbbbbdddbddddd9dd9d9999dd999999dd99dd99dd99dd
+        ccccccccbbbbbbbbbbbbbbbbddddddddd9dd99dd99dd99dd99dd99dd99dd99dd
+        ccccccccbbbbbbbbbbbbbbbbddbddddd99dd9d9999dd99dd99dd99dd99dd99dd
+        ccccccdcbbbbbbdbbbbbbbdbddbbbbdbd9bdbbdb99bdbbdb99cdccdc99bdbbdb
+    ]],
+    [[
+        ccdc9999ccdc99ddccdc99ddccdc99ddccdcddddbbbbbbbbbbbbbbbbdddddddd
+        99dd999d99dd999d99dd999999dd9d99ddddddddbbbbbbbbbbbbbbbbdddddddd
+        99dd99dd99dd99ddd9dd99999ddd9d99ddbdddddbbbbbbbbbbbbbbbbdddddddd
+        99dd999999dd99dd99dd99ddd9dd99dddddbddddbbbbbbbbbbbbbbbbdddddddd
+        99bdbbdb99cdccdc99bdbbdb99bdbbdbddbdbbdbbbbbbbdbbbbbbbdbdddddddd
+    ]],
+    [[
+        ccccccccbbbbbbbbbbbbbbbbccccddddccdcfdffccdcffddccdcffddccdcffdd
+        ccccccccbbbbbbbbbbbbbbbbdddbdddddfddfdffffddffffffddffddffddffdd
+        ccccccccbbbbbbbbbbbbbbbbdddddddddfddffddffddffddffddffddffddffdd
+        ccccccccbbbbbbbbbbbbbbbbddbdddddffddfdffffddffddffddffddffddffdd
+        ccccccdcbbbbbbdbbbbbbbdbddbbbbdbdfbdbbdbffbdbbdbffcdccdcffbdbbdb
+    ]],
+    [[
+        ccdcffffccdcffddccdcffddccdcffddccdcddddbbbbbbbbbbbbbbbbdddddddd
+        ffddfffdffddfffdffddffffffddfdffddddddddbbbbbbbbbbbbbbbbdddddddd
+        ffddffddffddffdddfddfffffdddfdffddbdddddbbbbbbbbbbbbbbbbdddddddd
+        ffddffffffddffddffddffdddfddffdddddbddddbbbbbbbbbbbbbbbbdddddddd
+        ffbdbbdbffcdccdcffbdbbdbffbdbbdbddbdbbdbbbbbbbdbbbbbbbdbdddddddd
+    ]],
+}
+local NAME_ROW_BYTES = 9 * 32
+local AQUA_PORTRAIT_BYTES = 4 * 32
+
+-- Falzar's forms' names in English, the first, AquaCross's, in both looks ours (`AQUA_NAME`).
+local function falzar_names(set: Set): Tiles
+    local own, japanese = at(set.BR6E, custom.FORM_NAMES.place), at(set.BR6J, custom.FORM_NAMES.place)
+    local name, look = 2 * NAME_ROW_BYTES, 5 * 2 * NAME_ROW_BYTES
+    local parts: { Tiles } = {}
+    for l = 0, 1 do
+        for row = 0, 1 do
+            local from = japanese + l * look + row * NAME_ROW_BYTES
+            table.insert(parts, gba.tiles(set.BR6J, from, AQUA_PORTRAIT_BYTES))
+            table.insert(parts, gba.tiles(bytes.hex(AQUA_NAME[2 * l + row + 1]), 0, NAME_ROW_BYTES - AQUA_PORTRAIT_BYTES))
+        end
+        table.insert(parts, gba.tiles(set.BR6E, own + l * look + name, look - name))
+    end
+    return gba.join(parts)
+end
+
 -- A version's own pictures, from its US ROM: the Beast Out button, the version's Beast's (`sub_8028250`: 4x2 a set:
 -- selectable, unavailable, battle mode 1's, and the hidden slot's), with its picture in the chip window; the forms'
 -- names in its release's English words. The picture's palette is the first of two (`sub_802871C` takes the one the
@@ -210,7 +264,7 @@ local function version_pictures(set: Set, version: string): VersionPictures
     }
     return {
         buttons = { { name = BEAST_OUT_BUTTON, value = beast_out } },
-        form_names = custom.tiles(rom, custom.FORM_NAMES),
+        form_names = if version == versions.FALZAR then falzar_names(set) else custom.tiles(rom, custom.FORM_NAMES),
         form_name_palettes = palettes(rom, FORM_NAME_PALETTES, FORM_NAME_PALETTE_COUNT),
     }
 end
