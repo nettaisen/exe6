@@ -2,14 +2,14 @@
 [voices]
 wave_5 = { program = 58, shift = 12, role = "bass" }
 wave_6 = { program = 65, role = "bass" }
-wave_7 = { program = 17, shift = 12 }
+wave_7 = { program = 58, shift = 12, role = "bass" }
 square_0 = { program = 60, shift = -12, role = "lead" }
 square_1 = { program = 60, shift = -12, role = "lead" }
 square_2 = { program = 60, shift = -12, role = "lead" }
 square_3 = { program = 60, shift = -12, role = "lead" }
 sample_64 = { program = 62 }
 sample_65 = { program = 63 }
-sample_67 = { program = 68 }
+sample_67 = { program = 68, shift = -12 } # a guitar's low string
 sample_68 = { program = 60 }
 sample_70 = { program = 69 }
 sample_71 = { program = 23, shift = 5 }
@@ -52,7 +52,7 @@ sample_83 = { program = 73 }
 
 # The title screen's.
 [songs.1]
-levels = { t0v2 = 59, t0v3 = 65, t0v4 = 58, t0v18 = 62, t1v6 = 104, t1v7 = 98, t2v16 = 80, t4v22 = 109, t4v25 = 65, t4v48 = 58, t4v49 = 121, t4v50 = 125, t5v26 = 102, t5v45 = 79, t5v46 = 115, t5v49 = 119, t6v28 = 81, t6v46 = 112, t6v48 = 66, drums = 87 }
+levels = { t0v2 = 59, t0v3 = 65, t0v4 = 58, t0v18 = 62, t1v6 = 104, t1v7 = 98, t2v16 = 80, t4v22 = 109, t4v25 = 103, t4v48 = 88, t4v49 = 121, t4v50 = 125, t5v26 = 102, t5v45 = 79, t5v46 = 115, t5v49 = 119, t6v28 = 81, t6v46 = 112, t6v48 = 88, drums = 87 }
 parts.t0 = { program = 71, shift = -12 }
 parts.t0v2 = { program = 27, shift = -24 }
 parts.t0v18 = { program = 77, shift = -12 } # it swells in
@@ -61,8 +61,9 @@ parts.t0v18 = { program = 77, shift = -12 } # it swells in
 [songs.21]
 beat = "floor"
 pad = true
-levels = { t0v2 = 111, t0v3 = 73, t1v7 = 102, t1v8 = 108, t2v16 = 81, t4v35 = 99, t4v46 = 114, t4v52 = 72, t5v28 = 83, t5v36 = 98, t5v46 = 118, t5v51 = 98, drums = 84, pad = 43 }
+levels = { t0v2 = 111, t0v3 = 73, t1v7 = 102, t1v8 = 108, t2v16 = 81, t4v35 = 99, t4v46 = 114, t4v52 = 72, t5v28 = 83, t5v36 = 124, t5v46 = 118, t5v51 = 98, drums = 84, pad = 43 }
 parts.t0 = { program = 53, shift = -12 }
+parts.t5v36 = { program = 60, shift = -3 } # the boss battle's buzzing synth
 parts.t0v3 = { program = 71, shift = -12 } # held lines, which the pluck can't hold
 
 # Boss battle.
@@ -72,16 +73,16 @@ levels = { t0v2 = 73, t0v3 = 71, t0v4 = 69, t0v10 = 59, t1v5 = 74, t1v6 = 107, t
 parts.t0 = { program = 6, shift = -12 }
 # A riff behind the melody, which track 4 has meanwhile.
 parts.t1v5 = { program = 60, shift = -12 }
-# The riff: a guitar, then a buzzing synth. (That is a chord, F, C and G for an A#: the G is loudest, and the bass has the F.)
-parts.t4v39 = { program = 68, shift = -12 }
+# The buzzing synth after the riff's guitar. (It is a chord, F, C and G for an A#: the G is loudest, and the bass has the F.)
 parts.t4v36 = { program = 60, shift = -3 }
 parts.t5v36 = { program = 60, shift = -3 }
 
 # Final battle.
 [songs.23]
 pad = true
-levels = { t0v3 = 64, t0v4 = 59, t0v55 = 63, t0v56 = 78, t1v5 = 111, t1v7 = 107, t1v8 = 104, t2v16 = 80, t4v22 = 86, t4v25 = 90, t4v29 = 102, t4v30 = 127, t4v36 = 104, t4v38 = 88, t4v39 = 75, t4v44 = 84, t4v45 = 85, t4v46 = 123, t4v48 = 88, t4v53 = 127, t5v46 = 127, drums = 88, pad = 44 }
+levels = { t0v3 = 64, t0v4 = 59, t0v55 = 63, t0v56 = 78, t1v5 = 111, t1v7 = 107, t1v8 = 104, t2v16 = 80, t4v22 = 86, t4v25 = 113, t4v29 = 102, t4v30 = 127, t4v36 = 124, t4v38 = 88, t4v39 = 112, t4v44 = 84, t4v45 = 85, t4v46 = 123, t4v48 = 105, t4v53 = 127, t5v46 = 127, drums = 88, pad = 44 }
 parts.t0 = { program = 6, shift = -12 }
+parts.t4v36 = { program = 60, shift = -3 } # the boss battle's buzzing synth
 
 # Winner, special.
 [songs.25]
@@ -90,7 +91,7 @@ parts.t0 = { program = 71, shift = -12 }
 
 # Loser.
 [songs.26]
-levels = { t0v73 = 70, t1v72 = 105, t2v70 = 102, t2v71 = 82, t4v74 = 127, t4v75 = 97, t4v76 = 107, t5v38 = 86, t5v44 = 82, t5v77 = 127, drums = 87 }
+levels = { t0v73 = 70, t1v72 = 105, t2v70 = 102, t2v71 = 60, t4v74 = 127, t4v75 = 97, t4v76 = 107, t5v38 = 86, t5v44 = 82, t5v77 = 127, drums = 87 }
 parts.t0 = { program = 60, shift = -12, role = "backing" }
 
 # Winner.
