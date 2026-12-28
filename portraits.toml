@@ -40,7 +40,12 @@ ground_cross = { picture = { set = "bn6", number = 108 }, middle = [990, 342], t
 dust_cross = { picture = { set = "bn6", number = 113 }, middle = [927, 227], tall = 368, ground = 0x7BFFFF, face = { middle = [927, 194], tall = 232 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
 
 # The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
+# (EXE6's gallery has these four only as MegaMan's Crosses, or not at all: they are the other games'.)
 [party]
+megaman = { picture = { set = "bn5", number = 59 }, head = { middle = [960, 200], tall = 175 } }
+protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 } }
+tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, solid = true }
+aquaman = { picture = { set = "bn4", number = 113 }, head = { middle = [962, 525], tall = 335 }, solid = true }
 slashman = { picture = { set = "bn6", number = 128 }, head = { middle = [833, 269], tall = 145 } }
 elecman = { picture = { set = "bn6", number = 131 }, head = { middle = [960, 195], tall = 155 } }
 eraseman = { picture = { set = "bn6", number = 132 }, head = { middle = [850, 325], tall = 180 }, solid = true }
