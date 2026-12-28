@@ -14,6 +14,7 @@ local custom = require("@self/custom")
 local lettering = require("@self/lettering")
 local sprites = require("@self/sprites")
 local stage = require("@self/stage")
+local redrawn = require("@self/redrawn")
 
 local recipe: Recipe = {
     -- Every ROM of a complete Legacy Collection, each required, in the order its places read an address by (a
@@ -35,6 +36,7 @@ local recipe: Recipe = {
                 backgrounds = stage.backgrounds(set.BR6E),
                 hud = h,
                 custom = c,
+                collection = redrawn.collection(),
             },
             sound = { from = set.BR6E },
         }
