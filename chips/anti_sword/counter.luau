@@ -6,6 +6,7 @@
 
 local attachment = require("../../objects/attachment")
 local common = require("@exelib/anti_sword/counter")
+local home = require("../../lib/traps/home")
 local parts = require("../../lib/swords/parts")
 local sonic_boom = require("../../lib/swords/sonic_boom")
 
@@ -22,6 +23,7 @@ function counter.action_with(id: string, blade: AttachmentLook, boom_kind: Kind?
         swing_sound = parts.swing,
         attachment = attachment.kind,
         blade_anim = parts.blade_anim,
+        before_finish = home.go,
     }
 end
 

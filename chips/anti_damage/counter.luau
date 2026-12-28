@@ -6,6 +6,7 @@
 
 local common = require("@exelib/anti_damage/counter")
 local effects = require("../../lib/effects")
+local home = require("../../lib/traps/home")
 local shuriken = require("./shuriken")
 
 local counter = {}
@@ -20,6 +21,7 @@ counter.action = common.action_at {
     vanish_sound = asset.sound("trap_vanish"),
     throw_sound = asset.sound("boomerang"),
     puff = effects.bubbles,
+    before_back = home.go,
 }
 
 return counter

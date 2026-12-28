@@ -14,6 +14,7 @@ local beast_claw = require("../../navis/megaman/weapons/beast_claw")
 local slash_charge = require("../../navis/megaman/forms/slash_cross/charge")
 local kind = require("../forms/kind")
 local lockon = require("../lockon")
+local trap_home = require("../../lib/traps/home")
 
 local rush = {}
 
@@ -183,7 +184,15 @@ end
 local function attack(navi: Object, s: State)
     local action = navi:navi_action()
     if not STATES[action] then
+        local home_x, home_y = navi.future_panel_x, navi.future_panel_y
         navi:run_wrapped()
+        local requests = navi.requests
+        if not navi.wrapped and (requests.anti_damage_triggered or requests.anti_sword_triggered or requests.body_guard_triggered) then
+            -- A trap's counter took over (GunDelSol's `check_reactive_abort`)
+            -- and the rush is over: the counter brings the navi home.
+            trap_home.keep(navi, home_x, home_y)
+            return
+        end
         if navi:navi_action() ~= EngineAction.idle then
             return
         end

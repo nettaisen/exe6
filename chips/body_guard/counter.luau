@@ -5,6 +5,7 @@
 -- starts it by role (`actions.body_guard_counter`, rules/roles.luau).
 
 local effects = require("../../lib/effects")
+local home = require("../../lib/traps/home")
 local regions = require("@exelib/regions")
 local striker = require("./striker")
 
@@ -69,6 +70,8 @@ end
 -- `sub_80EEE10`: back, its trap request done; 6 ticks, then idle.
 local function back(me: Object, s: State)
     if me.step_init == 0 then
+        -- (Still hidden: home from a rush the trap cut short.)
+        home.go(me)
         me:set_animation(0)
         me.collision:set_region(regions.single)
         me:unreserve_panel(me.future_panel_x, me.future_panel_y)
