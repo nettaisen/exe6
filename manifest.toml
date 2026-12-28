@@ -6,5 +6,5 @@ kind = "game"
 # What plays with what: two players play together, and a replay plays, on content of the same major and minor version.
 # Raise the patch number for a change that keeps that, the minor (or major) number for one that breaks it: any change to
 # how a match plays, and any definition, asset name or state field added, removed or renamed (docs/content.md).
-version = "1.0.2"
+version = "1.0.3"
 depends = ["exelib"]
