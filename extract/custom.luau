@@ -13,6 +13,7 @@ local patches = require("@exelib/extract/patches")
 local buttons = require("@exelib/extract/buttons")
 local hud = require("./hud")
 local versions = require("./versions")
+local redrawn = require("./redrawn")
 local jp = require("./jp")
 
 local at = place.at
@@ -406,6 +407,7 @@ function custom.custom(set: Set, names: AssetNames): CustomScreen
     for id = 0, hud.CHIP_COUNT - 1 do
         table.insert(chip_arts, chip_art(set, names, id))
     end
+    redrawn(chip_arts)
     local ok = custom.picture(rom, custom.OK)
     local ok_picked = custom.picture(rom, custom.OK_PICKED)
     local other = custom.picture(rom, custom.OTHER)
