@@ -33,3 +33,65 @@ tomahawk_cross = { picture = { set = "bn6", number = 103 }, middle = [947, 389],
 tengu_cross = { picture = { set = "bn6", number = 97 }, middle = [954, 324], tall = 473, ground = 0x70AA3C, face = { middle = [930, 310], tall = 170 }, name = { en = "Tengu", ja = "テング", zh-Hans = "天狗", zh-Hant = "天狗" } }
 ground_cross = { picture = { set = "bn6", number = 108 }, middle = [972, 321], tall = 340, ground = 0x965828, face = { middle = [1000, 322], tall = 125 }, name = { en = "Ground", ja = "グランド", zh-Hans = "地面", zh-Hant = "地面" } }
 dust_cross = { picture = { set = "bn6", number = 113 }, middle = [922, 262], tall = 407, ground = 0x3C826E, face = { middle = [940, 195], tall = 165 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
+
+# How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
+# third as high; 0.35 for a chip not here.
+[dimming]
+anti_damage = 0.15
+anti_navi = 0.0
+aquaman = 0.55
+aquaman_ex = 0.55
+aquaman_sp = 0.55
+blastman = 0.2
+blastman_ex = 0.2
+blastman_sp = 0.2
+blizzard_ball = 0.45
+burn_square_1 = 0.5
+burn_square_2 = 0.5
+burn_square_3 = 0.5
+circusman = 0.7
+circusman_ex = 0.7
+circusman_sp = 0.7
+colonel = 0.42
+colonel_ex = 0.42
+colonel_sp = 0.42
+discord = 0.15
+diveman = 0.0
+diveman_ex = 0.0
+diveman_sp = 0.0
+dustman = 0.15
+dustman_ex = 0.15
+dustman_sp = 0.15
+elecman = 0.5
+elecman_ex = 0.5
+elecman_sp = 0.5
+elementman = 0.0
+elementman_ex = 0.0
+elementman_sp = 0.0
+fanfare = 0.15
+geddon = 0.15
+groundman = 0.3
+groundman_ex = 0.3
+groundman_sp = 0.3
+invisible = 0.1
+judgeman = 0.1
+judgeman_ex = 0.1
+judgeman_sp = 0.1
+life_synchro = 0.4
+mine = 0.15
+otenko = 0.25
+protoman = 0.6
+protoman_ex = 0.6
+protoman_sp = 0.6
+silence = 0.15
+slashman = 0.4
+slashman_ex = 0.4
+slashman_sp = 0.4
+snake = 0.75
+tenguman = 0.0
+tenguman_ex = 0.0
+tenguman_sp = 0.0
+timpani = 0.15
+tomahawkman = 0.45
+tomahawkman_ex = 0.45
+tomahawkman_sp = 0.45
