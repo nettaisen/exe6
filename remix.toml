@@ -68,8 +68,14 @@ parts.t0v3 = { program = 71, shift = -12 } # held lines, which the pluck can't h
 # Boss battle.
 [songs.22]
 pad = true
-levels = { t0v2 = 58, t0v3 = 57, t0v4 = 55, t0v10 = 59, t1v5 = 93, t1v6 = 107, t1v7 = 105, t1v8 = 114, t2v16 = 79, t4v22 = 104, t4v29 = 101, t4v36 = 97, t4v39 = 73, t4v48 = 73, t5v21 = 110, t5v36 = 100, t5v45 = 88, t5v46 = 122, drums = 86, pad = 43 }
+levels = { t0v2 = 73, t0v3 = 71, t0v4 = 69, t0v10 = 59, t1v5 = 74, t1v6 = 107, t1v7 = 105, t1v8 = 114, t2v16 = 79, t4v22 = 104, t4v29 = 101, t4v36 = 126, t4v39 = 114, t4v48 = 88, t5v21 = 110, t5v36 = 120, t5v45 = 88, t5v46 = 122, drums = 86, pad = 43 }
 parts.t0 = { program = 6, shift = -12 }
+# A riff behind the melody, which track 4 has meanwhile.
+parts.t1v5 = { program = 60, shift = -12 }
+# The riff: a guitar, then a buzzing synth. (That is a chord, F, C and G for an A#: the G is loudest, and the bass has the F.)
+parts.t4v39 = { program = 68, shift = -12 }
+parts.t4v36 = { program = 60, shift = -3 }
+parts.t5v36 = { program = 60, shift = -3 }
 
 # Final battle.
 [songs.23]
