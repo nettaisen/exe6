@@ -11,6 +11,7 @@
 # Every head is as large in its place: a face is 1.45 times as tall as the helmet and a figure 2.3 times, but no less than
 # 150 and 240, past which the picture shows how coarse it is. A figure in dark `smoke` has all of that let the stripes
 # through.
+# `white` is a pixel in each white part of a figure's own that has lines all about it, and so looks like its paper.
 # `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
@@ -33,7 +34,7 @@ slash_cross = { picture = { set = "bn6", number = 69 }, middle = [676, 339], tal
 erase_cross = { picture = { set = "bn6", number = 80 }, middle = [965, 286], tall = 294, ground = 0xF78C9C, solid = true, face = { middle = [965, 260], tall = 186 }, name = { en = "Erase", ja = "キラー", zh-Hans = "杀手", zh-Hant = "殺手" } }
 charge_cross = { picture = { set = "bn6", number = 87 }, middle = [891, 556], tall = 368, ground = 0x8CD610, face = { middle = [891, 523], tall = 232 }, name = { en = "Charge", ja = "チャージ", zh-Hans = "冲锋", zh-Hant = "衝鋒" } }
 aqua_cross = { picture = { set = "bn6", number = 91 }, middle = [1040, 224], tall = 340, ground = 0xE78400, face = { middle = [1040, 193], tall = 214 }, name = { en = "Aqua", ja = "アクア", zh-Hans = "水", zh-Hant = "水" } }
-tomahawk_cross = { picture = { set = "bn6", number = 103 }, middle = [863, 417], tall = 258, ground = 0x9CDE52, face = { middle = [863, 394], tall = 162 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
+tomahawk_cross = { picture = { set = "bn6", number = 103 }, middle = [863, 417], tall = 258, ground = 0x9CDE52, solid = true, face = { middle = [863, 394], tall = 162 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
 tengu_cross = { picture = { set = "bn6", number = 97 }, middle = [910, 357], tall = 390, ground = 0x3973A5, face = { middle = [910, 322], tall = 246 }, name = { en = "Tengu", ja = "テング", zh-Hans = "天狗", zh-Hant = "天狗" } }
 ground_cross = { picture = { set = "bn6", number = 108 }, middle = [990, 342], tall = 248, ground = 0x00BDC6, face = { middle = [990, 320], tall = 156 }, name = { en = "Ground", ja = "グランド", zh-Hans = "地面", zh-Hant = "地面" } }
 dust_cross = { picture = { set = "bn6", number = 113 }, middle = [927, 227], tall = 368, ground = 0x7BFFFF, face = { middle = [927, 194], tall = 232 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
