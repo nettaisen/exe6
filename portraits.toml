@@ -7,13 +7,15 @@
 # paper it is on, and drawn on stripes of `ground` (a Cross's is the color behind its face in the emotion window): `middle` is the pixel at the place's middle, and `tall` how many
 # are as tall as the place. Its glow, smoke or water lets the stripes through; a `solid` one has none, but light parts
 # that would. `face` is the closer part shown where only a small face goes, its head's middle and how many pixels are as
-# tall as that. `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
+# tall as that. All of a kind are as tall, so that none is made larger than the others: a figure 320, a face 200. A figure
+# in dark `smoke` has all of that let the stripes through.
+# `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
 [buttons]
 # (The head, over the button's name.)
-beast_out.gregar = { picture = { set = "bn6", number = 117 }, box = [737, 413, 1157, 599], focus = 0.0 }
-beast_out.falzar = { picture = { set = "bn6", number = 123 }, box = [861, 503, 1281, 689], focus = 0.0 }
+beast_out.gregar = { picture = { set = "bn6", number = 117 }, box = [721, 413, 1173, 613], focus = 0.0 }
+beast_out.falzar = { picture = { set = "bn6", number = 123 }, box = [845, 503, 1297, 703], focus = 0.0 }
 
 [navis]
 megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
@@ -21,18 +23,18 @@ megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446]
 link_navi = { picture = { set = "trophies", number = 33 }, box = [66, 80, 446, 446], focus = 0.12 }
 
 [forms]
-gregar_beast = { picture = { set = "bn6", number = 117 }, box = [650, 385, 1330, 858], focus = 0.2, face = { middle = [972, 490], tall = 110 } }
-falzar_beast = { picture = { set = "bn6", number = 123 }, box = [640, 270, 1420, 813], focus = 0.7, face = { middle = [1048, 568], tall = 115 } }
-heat_cross = { picture = { set = "bn6", number = 64 }, middle = [952, 302], tall = 295, ground = 0x296373, face = { middle = [935, 324], tall = 125 }, name = { en = "Heat", ja = "ヒート", zh-Hans = "高热", zh-Hant = "高熱" } }
-elec_cross = { picture = { set = "bn6", number = 74 }, middle = [968, 415], tall = 234, ground = 0x9CBD00, face = { middle = [1008, 397], tall = 112 }, name = { en = "Elec", ja = "エレキ", zh-Hans = "电力", zh-Hant = "電氣" } }
-slash_cross = { picture = { set = "bn6", number = 69 }, middle = [780, 371], tall = 457, ground = 0xF7C631, solid = true, face = { middle = [680, 300], tall = 190 }, name = { en = "Slash", ja = "スラッシュ", zh-Hans = "利爪", zh-Hant = "利爪" } }
-erase_cross = { picture = { set = "bn6", number = 80 }, middle = [966, 257], tall = 277, ground = 0xF78C9C, solid = true, face = { middle = [960, 255], tall = 145 }, name = { en = "Erase", ja = "キラー", zh-Hans = "杀手", zh-Hant = "殺手" } }
-charge_cross = { picture = { set = "bn6", number = 87 }, middle = [899, 470], tall = 358, ground = 0x8CD610, face = { middle = [890, 543], tall = 170 }, name = { en = "Charge", ja = "チャージ", zh-Hans = "冲锋", zh-Hant = "衝鋒" } }
-aqua_cross = { picture = { set = "bn6", number = 91 }, middle = [1031, 268], tall = 340, ground = 0xE78400, face = { middle = [1040, 200], tall = 155 }, name = { en = "Aqua", ja = "アクア", zh-Hans = "水", zh-Hant = "水" } }
-tomahawk_cross = { picture = { set = "bn6", number = 103 }, middle = [947, 389], tall = 271, ground = 0x9CDE52, face = { middle = [860, 394], tall = 115 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
-tengu_cross = { picture = { set = "bn6", number = 97 }, middle = [954, 324], tall = 473, ground = 0x3973A5, face = { middle = [930, 322], tall = 170 }, name = { en = "Tengu", ja = "テング", zh-Hans = "天狗", zh-Hant = "天狗" } }
-ground_cross = { picture = { set = "bn6", number = 108 }, middle = [972, 321], tall = 340, ground = 0x00BDC6, face = { middle = [1000, 334], tall = 125 }, name = { en = "Ground", ja = "グランド", zh-Hans = "地面", zh-Hant = "地面" } }
-dust_cross = { picture = { set = "bn6", number = 113 }, middle = [922, 262], tall = 407, ground = 0x7BFFFF, face = { middle = [940, 214], tall = 165 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
+gregar_beast = { picture = { set = "bn6", number = 117 }, box = [650, 385, 1330, 858], focus = 0.2, face = { middle = [972, 490], tall = 200 } }
+falzar_beast = { picture = { set = "bn6", number = 123 }, box = [690, 315, 1370, 788], focus = 0.7, face = { middle = [1048, 568], tall = 200 } }
+heat_cross = { picture = { set = "bn6", number = 64 }, middle = [952, 302], tall = 320, ground = 0x296373, face = { middle = [935, 324], tall = 200 }, name = { en = "Heat", ja = "ヒート", zh-Hans = "高热", zh-Hant = "高熱" } }
+elec_cross = { picture = { set = "bn6", number = 74 }, middle = [968, 415], tall = 320, ground = 0x9CBD00, face = { middle = [1008, 397], tall = 200 }, name = { en = "Elec", ja = "エレキ", zh-Hans = "电力", zh-Hant = "電氣" } }
+slash_cross = { picture = { set = "bn6", number = 69 }, middle = [780, 371], tall = 320, ground = 0xF7C631, solid = true, face = { middle = [680, 300], tall = 200 }, name = { en = "Slash", ja = "スラッシュ", zh-Hans = "利爪", zh-Hant = "利爪" } }
+erase_cross = { picture = { set = "bn6", number = 80 }, middle = [966, 257], tall = 320, ground = 0xF78C9C, solid = true, face = { middle = [960, 255], tall = 200 }, name = { en = "Erase", ja = "キラー", zh-Hans = "杀手", zh-Hant = "殺手" } }
+charge_cross = { picture = { set = "bn6", number = 87 }, middle = [899, 470], tall = 320, ground = 0x8CD610, face = { middle = [890, 543], tall = 200 }, name = { en = "Charge", ja = "チャージ", zh-Hans = "冲锋", zh-Hant = "衝鋒" } }
+aqua_cross = { picture = { set = "bn6", number = 91 }, middle = [1031, 268], tall = 320, ground = 0xE78400, face = { middle = [1040, 200], tall = 200 }, name = { en = "Aqua", ja = "アクア", zh-Hans = "水", zh-Hant = "水" } }
+tomahawk_cross = { picture = { set = "bn6", number = 103 }, middle = [947, 389], tall = 320, ground = 0x9CDE52, face = { middle = [860, 394], tall = 200 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
+tengu_cross = { picture = { set = "bn6", number = 97 }, middle = [954, 324], tall = 320, ground = 0x3973A5, face = { middle = [930, 322], tall = 200 }, name = { en = "Tengu", ja = "テング", zh-Hans = "天狗", zh-Hant = "天狗" } }
+ground_cross = { picture = { set = "bn6", number = 108 }, middle = [972, 321], tall = 320, ground = 0x00BDC6, face = { middle = [1000, 334], tall = 200 }, name = { en = "Ground", ja = "グランド", zh-Hans = "地面", zh-Hant = "地面" } }
+dust_cross = { picture = { set = "bn6", number = 113 }, middle = [922, 262], tall = 320, ground = 0x7BFFFF, face = { middle = [940, 214], tall = 200 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
 
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.
