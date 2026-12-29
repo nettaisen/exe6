@@ -25,17 +25,17 @@ beast_out.falzar = { picture = { set = "bn6", number = 123 }, box = [845, 503, 1
 # (Its turns spent.)
 beast_over.gregar = { picture = { set = "bn6", number = 120 }, box = [679, 410, 1131, 610], focus = 0.0, black = true }
 beast_over.falzar = { picture = { set = "bn6", number = 126 }, box = [784, 540, 1236, 740], focus = 0.0, black = true }
-# (With a Cross chosen or worn, the Cross's own beast, on its stripes.)
-beast_out.heat_cross = { picture = { set = "bn6", number = 66 }, middle = [884, 500], tall = 205, ground = 0x296373 }
-beast_out.slash_cross = { picture = { set = "bn6", number = 71 }, middle = [738, 596], tall = 275, ground = 0xF7C631 }
-beast_out.elec_cross = { picture = { set = "bn6", number = 77 }, middle = [935, 455], tall = 200, ground = 0x9CBD00, paper = [[1160, 540]] }
-beast_out.erase_cross = { picture = { set = "bn6", number = 84 }, middle = [902, 520], tall = 205, ground = 0xF78C9C }
-beast_out.charge_cross = { picture = { set = "bn6", number = 89 }, middle = [1014, 420], tall = 220, ground = 0x8CD610 }
-beast_out.aqua_cross = { picture = { set = "bn6", number = 94 }, middle = [984, 595], tall = 200, ground = 0xE78400 }
-beast_out.tengu_cross = { picture = { set = "bn6", number = 100 }, middle = [992, 435], tall = 150, ground = 0x3973A5 }
-beast_out.tomahawk_cross = { picture = { set = "bn6", number = 105 }, middle = [1092, 512], tall = 150, ground = 0x9CDE52 }
-beast_out.ground_cross = { picture = { set = "bn6", number = 111 }, middle = [984, 590], tall = 160, ground = 0x00BDC6 }
-beast_out.dust_cross = { picture = { set = "bn6", number = 115 }, middle = [952, 440], tall = 150, ground = 0x7BFFFF }
+# (With a Cross chosen or worn, the Cross's own beast, on its stripes; `name` is what a list of Crosses calls it in Beast Out.)
+beast_out.heat_cross = { picture = { set = "bn6", number = 66 }, middle = [884, 500], tall = 205, ground = 0x296373, name = { en = "HeatBeast", ja = "ヒートビースト", zh-Hans = "高热兽化", zh-Hant = "高熱獸化" } }
+beast_out.slash_cross = { picture = { set = "bn6", number = 71 }, middle = [738, 596], tall = 275, ground = 0xF7C631, name = { en = "SlashBeast", ja = "スラッシュビースト", zh-Hans = "利爪兽化", zh-Hant = "利爪獸化" } }
+beast_out.elec_cross = { picture = { set = "bn6", number = 77 }, middle = [935, 455], tall = 200, ground = 0x9CBD00, paper = [[1160, 540]], name = { en = "ElecBeast", ja = "エレキビースト", zh-Hans = "电力兽化", zh-Hant = "電氣獸化" } }
+beast_out.erase_cross = { picture = { set = "bn6", number = 84 }, middle = [902, 520], tall = 205, ground = 0xF78C9C, name = { en = "EraseBeast", ja = "キラービースト", zh-Hans = "杀手兽化", zh-Hant = "殺手獸化" } }
+beast_out.charge_cross = { picture = { set = "bn6", number = 89 }, middle = [1014, 420], tall = 220, ground = 0x8CD610, name = { en = "ChargeBeast", ja = "チャージビースト", zh-Hans = "冲锋兽化", zh-Hant = "衝鋒獸化" } }
+beast_out.aqua_cross = { picture = { set = "bn6", number = 94 }, middle = [984, 595], tall = 200, ground = 0xE78400, name = { en = "AquaBeast", ja = "アクアビースト", zh-Hans = "水之兽化", zh-Hant = "水之獸化" } }
+beast_out.tengu_cross = { picture = { set = "bn6", number = 100 }, middle = [992, 435], tall = 150, ground = 0x3973A5, name = { en = "TenguBeast", ja = "テングビースト", zh-Hans = "天狗兽化", zh-Hant = "天狗獸化" } }
+beast_out.tomahawk_cross = { picture = { set = "bn6", number = 105 }, middle = [1092, 512], tall = 150, ground = 0x9CDE52, name = { en = "TomahawkBeast", ja = "トマホークビースト", zh-Hans = "战斧兽化", zh-Hant = "戰斧獸化" } }
+beast_out.ground_cross = { picture = { set = "bn6", number = 111 }, middle = [984, 590], tall = 160, ground = 0x00BDC6, name = { en = "GroundBeast", ja = "グランドビースト", zh-Hans = "地面兽化", zh-Hant = "地面獸化" } }
+beast_out.dust_cross = { picture = { set = "bn6", number = 115 }, middle = [952, 440], tall = 150, ground = 0x7BFFFF, name = { en = "DustBeast", ja = "ダストビースト", zh-Hans = "尘埃兽化", zh-Hant = "塵埃獸化" } }
 
 [navis]
 megaman = { picture = { set = "bn4", number = 58 }, head = { middle = [917, 167], tall = 170 }, ground = 0x63BDFF }
