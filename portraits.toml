@@ -2,7 +2,7 @@
 # (`nettai_content::portraits`), and what the app's lists of forms call each. By navi, form or preset.
 #
 # A navi without an entry has its chip's picture. An entry is one of the collection's pictures (`Gallery::picture`): its
-# set and its number there. A scene is drawn as it is: `box` is the part shown (left, top, right, bottom), of which as
+# set and its number there; or, where that has none, a `file` of this folder. A scene is drawn as it is: `box` is the part shown (left, top, right, bottom), of which as
 # much is cut as the place shown in is too wide or too tall for, `focus` of it from the top. A figure is cut out of the
 # paper it is on, and drawn on stripes of `ground` (a Cross's is the color behind its face in the emotion window): `middle` is the pixel at the place's middle, and `tall` how many
 # are as tall as the place. Its glow, smoke or water lets the stripes through; a `solid` one has none, but light parts
@@ -49,7 +49,8 @@ chargeman = { picture = { set = "bn6", number = 136 }, head = { middle = [746, 3
 tenguman = { picture = { set = "bn6", number = 140 }, head = { middle = [905, 165], tall = 130 }, ground = 0x29639C }
 groundman = { picture = { set = "bn6", number = 145 }, head = { middle = [1025, 270], tall = 190 }, ground = 0x9CD610 }
 dustman = { picture = { set = "bn6", number = 149 }, head = { middle = [787, 262], tall = 205 }, ground = 0x4AF7BD }
-heatman = { picture = { set = "bn6", number = 153 }, head = { middle = [942, 185], tall = 170 }, ground = 0x008C9C }
+# (The first volume's, which has the only one of him whole.)
+heatman = { picture = { file = "portraits/heatman.png" }, head = { middle = [925, 340], tall = 165 }, ground = 0x008C9C }
 # (Not a navi of the content, but a preset of MegaMan's shown as one.)
 link_navi = { picture = { set = "trophies", number = 33 }, box = [66, 80, 446, 446], focus = 0.12 }
 
@@ -88,7 +89,7 @@ aquaman = { eyes = { color = "any", at = [[167, 90, 9, 16], [214, 90, 9, 16]] } 
 chargeman = { eyes = { color = "green", at = [[226, 95, 13, 16], [156, 119, 9, 12]] } }
 elecman = { eyes = { color = "red", at = [[198, 97, 7, 9]] } }
 eraseman = { eyes = { color = "green", at = [[214, 83, 8, 7]] } }
-heatman = { eyes = { color = "yellow", at = [[157, 111, 6, 5], [183, 106, 6, 5]] } }
+heatman = { eyes = { color = "any", at = [[154, 64, 19, 19], [212, 48, 19, 19]] } }
 gregar_beast = { picture = { set = "bn6", number = 3 }, head = { middle = [757, 440], tall = 140 }, kind = "scene", mirrored = true, eyes = { color = "red", at = [[175, 118, 7, 12]] } }
 falzar_beast = { picture = { set = "bn6", number = 4 }, head = { middle = [1100, 460], tall = 140 }, kind = "scene", eyes = { color = "red", at = [[183, 109, 6, 10]] } }
 gregar_beast_over = { picture = { set = "bn6", number = 120 }, head = { middle = [905, 465], tall = 165 }, kind = "black", mirrored = true, eyes = { color = "red", at = [[183, 69, 11, 19], [198, 88, 14, 19]] } }
