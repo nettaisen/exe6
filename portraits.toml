@@ -22,6 +22,9 @@
 # (The head, over the button's name.)
 beast_out.gregar = { picture = { set = "bn6", number = 117 }, box = [721, 413, 1173, 613], focus = 0.0 }
 beast_out.falzar = { picture = { set = "bn6", number = 123 }, box = [845, 503, 1297, 703], focus = 0.0 }
+# (Its turns spent.)
+beast_over.gregar = { picture = { set = "bn6", number = 120 }, box = [679, 410, 1131, 610], focus = 0.0, black = true }
+beast_over.falzar = { picture = { set = "bn6", number = 126 }, box = [784, 540, 1236, 740], focus = 0.0, black = true }
 # (With a Cross chosen or worn, the Cross's own beast, on its stripes.)
 beast_out.heat_cross = { picture = { set = "bn6", number = 66 }, middle = [884, 500], tall = 205, ground = 0x296373 }
 beast_out.slash_cross = { picture = { set = "bn6", number = 71 }, middle = [738, 596], tall = 275, ground = 0xF7C631 }
