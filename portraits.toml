@@ -16,7 +16,7 @@
 # `white` is a pixel in each white part of a figure's own that has lines all about it, and so looks like its paper; `paper` one in each
 # part of its paper within it that has none, as in lightning.
 # `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
-# (`buttons`) has a picture by the form chosen on it or else worn, or else by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
+# (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
 [buttons]
 # (The head, over the button's name.)
@@ -25,7 +25,7 @@ beast_out.falzar = { picture = { set = "bn6", number = 123 }, box = [845, 503, 1
 # (Its turns spent.)
 beast_over.gregar = { picture = { set = "bn6", number = 120 }, box = [679, 410, 1131, 610], focus = 0.0, black = true }
 beast_over.falzar = { picture = { set = "bn6", number = 126 }, box = [784, 540, 1236, 740], focus = 0.0, black = true }
-# (With a Cross chosen or worn, the Cross's own beast, on its stripes; `name` is what a list of Crosses calls it in Beast Out.)
+# (A Cross in Beast Out, on its stripes, and what it is called once chosen.)
 beast_out.heat_cross = { picture = { set = "bn6", number = 66 }, middle = [884, 500], tall = 205, ground = 0x296373, name = { en = "HeatBeast", ja = "ヒートビースト", zh-Hans = "高热兽化", zh-Hant = "高熱獸化" } }
 beast_out.slash_cross = { picture = { set = "bn6", number = 71 }, middle = [738, 596], tall = 275, ground = 0xF7C631, name = { en = "SlashBeast", ja = "スラッシュビースト", zh-Hans = "利爪兽化", zh-Hant = "利爪獸化" } }
 beast_out.elec_cross = { picture = { set = "bn6", number = 77 }, middle = [935, 455], tall = 200, ground = 0x9CBD00, paper = [[1160, 540]], name = { en = "ElecBeast", ja = "エレキビースト", zh-Hans = "电力兽化", zh-Hant = "電氣獸化" } }
