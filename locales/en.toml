@@ -438,7 +438,7 @@ language = "en"
 "bombcorn" = { name = "BombCorn", long_name = "BombCorn" }
 "bomboy" = { name = "BomBoy", long_name = "BomBoy" }
 "bowlman" = { name = "BowlMan", long_name = "BowlMan" }
-"burnerman" = { name = "BurnMan", long_name = "BurnerMan" }
+"burnerman" = { name = "BurnMan", long_name = "BurnMan" }
 "canguard" = { name = "CanGard", long_name = "CanGuard" }
 "canodumb" = { name = "Canodumb", long_name = "Canodumb" }
 "chargeman" = { name = "ChrgeMan", long_name = "ChargeMan" }
