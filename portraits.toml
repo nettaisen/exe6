@@ -8,6 +8,8 @@
 # are as tall as the place. Its glow, smoke or water lets the stripes through; a `solid` one has none, but light parts
 # that would. `face` is the closer part shown where only a small face goes, its head's middle and how many pixels are as
 # tall as that.
+# A navi has one picture for every place: `head` is its head's middle and height as it is, and each place shows as much about it as
+# it has room for (on `ground`, the color behind its face in the emotion window, where the place has no color of its own).
 # Every head is as large in its place: a face is 1.45 times as tall as the helmet and a figure 2.3 times, but no less than
 # 150 and 240, past which the picture shows how coarse it is. A figure in dark `smoke` has all of that let the stripes
 # through.
@@ -33,7 +35,18 @@ beast_out.ground_cross = { picture = { set = "bn6", number = 111 }, middle = [98
 beast_out.dust_cross = { picture = { set = "bn6", number = 115 }, middle = [952, 440], tall = 150, ground = 0x7BFFFF }
 
 [navis]
-megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
+megaman = { picture = { set = "bn4", number = 58 }, head = { middle = [917, 167], tall = 170 }, ground = 0x63BDFF }
+protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 }, ground = 0x7B63D6 }
+tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, ground = 0xBDE7BD, solid = true }
+aquaman = { picture = { set = "bn4", number = 113 }, head = { middle = [962, 525], tall = 335 }, ground = 0xC6524A, solid = true }
+slashman = { picture = { set = "bn6", number = 128 }, head = { middle = [833, 269], tall = 145 }, ground = 0xF77B00 }
+elecman = { picture = { set = "bn6", number = 131 }, head = { middle = [960, 195], tall = 155 }, ground = 0xDE6394 }
+eraseman = { picture = { set = "bn6", number = 132 }, head = { middle = [850, 325], tall = 180 }, ground = 0x007B8C, solid = true }
+chargeman = { picture = { set = "bn6", number = 136 }, head = { middle = [746, 385], tall = 310 }, ground = 0xFFCE18 }
+tenguman = { picture = { set = "bn6", number = 140 }, head = { middle = [905, 165], tall = 130 }, ground = 0x29639C }
+groundman = { picture = { set = "bn6", number = 145 }, head = { middle = [1025, 270], tall = 190 }, ground = 0x9CD610 }
+dustman = { picture = { set = "bn6", number = 149 }, head = { middle = [787, 262], tall = 205 }, ground = 0x4AF7BD }
+heatman = { picture = { set = "bn6", number = 153 }, head = { middle = [942, 185], tall = 170 }, ground = 0x008C9C }
 # (Not a navi of the content, but a preset of MegaMan's shown as one.)
 link_navi = { picture = { set = "trophies", number = 33 }, box = [66, 80, 446, 446], focus = 0.12 }
 
@@ -53,20 +66,6 @@ dust_cross = { picture = { set = "bn6", number = 113 }, middle = [927, 227], tal
 
 # The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
 # (EXE6's gallery has these four only as MegaMan's Crosses, or not at all: they are the other games'.)
-[party]
-megaman = { picture = { set = "bn5", number = 59 }, head = { middle = [960, 200], tall = 175 } }
-protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 } }
-tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, solid = true }
-aquaman = { picture = { set = "bn4", number = 113 }, head = { middle = [962, 525], tall = 335 }, solid = true }
-slashman = { picture = { set = "bn6", number = 128 }, head = { middle = [833, 269], tall = 145 } }
-elecman = { picture = { set = "bn6", number = 131 }, head = { middle = [960, 195], tall = 155 } }
-eraseman = { picture = { set = "bn6", number = 132 }, head = { middle = [850, 325], tall = 180 }, solid = true }
-chargeman = { picture = { set = "bn6", number = 136 }, head = { middle = [746, 385], tall = 310 } }
-tenguman = { picture = { set = "bn6", number = 140 }, head = { middle = [905, 165], tall = 130 } }
-groundman = { picture = { set = "bn6", number = 145 }, head = { middle = [1025, 270], tall = 190 } }
-dustman = { picture = { set = "bn6", number = 149 }, head = { middle = [787, 262], tall = 205 } }
-heatman = { picture = { set = "bn6", number = 153 }, head = { middle = [942, 185], tall = 170 } }
-
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.
 [dimming]
