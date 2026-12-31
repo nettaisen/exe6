@@ -8,7 +8,7 @@
 -- presses A while dimmed during a strike, he goes on to the next corner of
 -- the delta (up to three strikes), as long as the panel is free; then he
 -- returns home, flashes the screen with a burst, and leaves. Without an
--- enemy navi ahead, he only marks the air. See docs/engine/chip-table.md
+-- enemy navi he can strike, he only leaves. See docs/engine/chip-table.md
 -- (navi chip subtype 28).
 
 local attachment = require("../../objects/attachment")
