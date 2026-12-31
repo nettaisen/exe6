@@ -68,43 +68,6 @@ tengu_cross = { picture = { set = "bn6", number = 97 }, middle = [910, 357], tal
 ground_cross = { picture = { set = "bn6", number = 108 }, middle = [990, 342], tall = 248, ground = 0x00BDC6, face = { middle = [990, 320], tall = 156 }, name = { en = "Ground", ja = "グランド", zh-Hans = "地面", zh-Hant = "地面" } }
 dust_cross = { picture = { set = "bn6", number = 113 }, middle = [927, 227], tall = 368, ground = 0x7BFFFF, face = { middle = [927, 194], tall = 232 }, name = { en = "Dust", ja = "ダスト", zh-Hans = "尘埃", zh-Hant = "塵埃" } }
 
-# What a head on the battle's HP plates has of its own, by navi or form. `eyes` keep their colors in Full Synchro, where
-# the rest is blue: their ovals (the middle, half the width and half the height) on a plate 384 by 204, and the color
-# that tells them from what is about them. `zoom` is for a head small in its helmet.
-# A beast has a picture of its own here: a `scene`, a `figure` on paper or one on `black`, `mirrored` where it looks left.
-[plates]
-tomahawkman = { eyes = { color = "any", at = [[174, 80, 6, 9], [210, 96, 5, 6]] } }
-megaman = { eyes = { color = "plain_green", at = [[192, 88, 72, 24]] } }
-aqua_cross = { eyes = { color = "green", at = [[148, 91, 7, 13], [193, 80, 11, 12]] } }
-charge_cross = { eyes = { color = "green", at = [[196, 108, 11, 10]] } }
-dust_cross = { eyes = { color = "green", at = [[192, 112, 10, 13], [234, 124, 10, 9]] } }
-elec_cross = { eyes = { color = "green", at = [[156, 78, 10, 13], [202, 91, 10, 14]] } }
-erase_cross = { eyes = { color = "green", at = [[171, 83, 11, 16], [225, 91, 10, 14]] } }
-ground_cross = { eyes = { color = "green", at = [[185, 101, 11, 14], [232, 119, 8, 10]] } }
-heat_cross = { eyes = { color = "green", at = [[191, 85, 10, 15], [154, 109, 8, 8]] } }
-slash_cross = { eyes = { color = "green", at = [[212, 92, 11, 15], [176, 123, 9, 6]] } }
-tengu_cross = { eyes = { color = "green", at = [[198, 97, 11, 13], [253, 96, 7, 10]] } }
-tomahawk_cross = { eyes = { color = "green", at = [[199, 92, 11, 14], [243, 89, 8, 10]] } }
-aquaman = { eyes = { color = "any", at = [[167, 90, 9, 16], [214, 90, 9, 16]] } }
-chargeman = { eyes = { color = "green", at = [[226, 95, 13, 16], [156, 119, 9, 12]] } }
-elecman = { eyes = { color = "red", at = [[198, 97, 7, 9]] } }
-eraseman = { eyes = { color = "green", at = [[214, 83, 8, 7]] } }
-heatman = { eyes = { color = "any", at = [[154, 64, 19, 19], [212, 48, 19, 19]] } }
-gregar_beast = { picture = { set = "bn6", number = 3 }, head = { middle = [757, 440], tall = 140 }, kind = "scene", mirrored = true, eyes = { color = "red", at = [[175, 118, 7, 12]] } }
-falzar_beast = { picture = { set = "bn6", number = 4 }, head = { middle = [1100, 460], tall = 140 }, kind = "scene", eyes = { color = "red", at = [[183, 109, 6, 10]] } }
-gregar_beast_over = { picture = { set = "bn6", number = 120 }, head = { middle = [905, 465], tall = 165 }, kind = "black", mirrored = true, eyes = { color = "red", at = [[183, 69, 11, 19], [198, 88, 14, 19]] } }
-falzar_beast_over = { picture = { set = "bn6", number = 126 }, head = { middle = [1010, 592], tall = 125 }, kind = "black", eyes = { color = "yellow", at = [[182, 95, 8, 14], [211, 104, 7, 9]] } }
-heat_cross_beast = { picture = { set = "bn6", number = 66 }, head = { middle = [884, 500], tall = 141 }, kind = "figure", eyes = { color = "red", at = [[216, 103, 7, 8]] } }
-slash_cross_beast = { picture = { set = "bn6", number = 71 }, head = { middle = [738, 596], tall = 190 }, kind = "figure", eyes = { color = "red", at = [[214, 103, 8, 10]] } }
-elec_cross_beast = { picture = { set = "bn6", number = 77 }, head = { middle = [935, 455], tall = 138 }, kind = "figure", eyes = { color = "red", at = [[187, 137, 6, 9]] } }
-erase_cross_beast = { picture = { set = "bn6", number = 84 }, head = { middle = [902, 520], tall = 141 }, kind = "figure", eyes = { color = "red", at = [[166, 83, 6, 9]] } }
-charge_cross_beast = { picture = { set = "bn6", number = 89 }, head = { middle = [1014, 420], tall = 152 }, kind = "figure", eyes = { color = "red", at = [[215, 125, 6, 11]] } }
-aqua_cross_beast = { picture = { set = "bn6", number = 94 }, head = { middle = [984, 595], tall = 138 }, kind = "figure", eyes = { color = "any", at = [[170, 98, 6, 8]] } }
-tengu_cross_beast = { picture = { set = "bn6", number = 100 }, head = { middle = [992, 435], tall = 103 }, kind = "figure", eyes = { color = "red", at = [[181, 84, 8, 11], [147, 94, 5, 9]] } }
-tomahawk_cross_beast = { picture = { set = "bn6", number = 105 }, head = { middle = [1092, 512], tall = 103 }, kind = "figure" }
-ground_cross_beast = { picture = { set = "bn6", number = 111 }, head = { middle = [984, 590], tall = 110 }, kind = "figure", eyes = { color = "red", at = [[206, 80, 8, 11], [166, 97, 8, 11]] } }
-dust_cross_beast = { picture = { set = "bn6", number = 115 }, head = { middle = [952, 440], tall = 103 }, kind = "figure", eyes = { color = "red", at = [[186, 75, 7, 10], [154, 85, 6, 7]] } }
-
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.
 [dimming]
